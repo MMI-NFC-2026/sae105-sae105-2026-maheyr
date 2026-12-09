@@ -1,0 +1,39 @@
+:root {
+    --surface-principale: #F4EEE3;
+    --surface-secondaire: #E8DFCE;
+    --surface-inverse: #1D2B24;
+    --texte-principal: #1F1E1B;
+    --texte-secondaire: #5B564D;
+    --accent: #B93E12;
+    --surface-etiquette: #F5D3BC;
+    --bordure: #CFC3AD;
+    --succes: #2E6A4E;
+    --voile-image: rgba(102, 34, 10, 0.12);
+    --surface-champ: #F5EDE3;
+
+    --espace-4: 0.25rem;
+    --espace-6: 0.375rem;
+    --espace-8: 0.5rem;
+    --espace-12: 0.75rem;
+    --espace-16: 1rem;
+    --espace-20: 1.25rem;
+    --espace-24: 1.5rem;
+    --espace-32: 2rem;
+    --espace-48: 3rem;
+
+    --rayon-petit: 0.25rem;
+    --rayon-moyen: 0.75rem;
+    --rayon-rond: 999px;
+
+    --taille-14: 0.875rem;
+    --taille-16: 1rem;
+    --taille-20: 1.25rem;
+    --taille-24: 1.5rem;
+    --taille-32: 2rem;
+    --taille-40: 2.5rem;
+
+    --police-titre: "Bricolage Grotesque", sans-serif;
+    --police-texte: "Atkinson Hyperlegible Next", sans-serif;
+}
+
+
