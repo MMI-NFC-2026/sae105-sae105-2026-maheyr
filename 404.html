@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page introuvable - Les Grands Prés</title>
+</head>
+<body>
+
+    <header class="header">
+        <a class="header__logo" href="/index.html">Les Grands Prés</a>
+
+        <button class="header__bouton" type="button"
+                aria-expanded="true" aria-controls="menu" hidden>
+            Menu
+        </button>
+
+        <nav class="header__menu" id="menu" aria-label="Navigation principale">
+            <ul>
+                <li><a href="/animaux.html">Les animaux</a></li>
+                <li><a href="/le-refuge.html">Le refuge</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+                <li><a href="/mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="erreur">
+
+        <nav class="fil-ariane" aria-label="Fil d’Ariane">
+            <a href="/index.html">Accueil</a> /
+            <span aria-current="page">Page introuvable</span>
+        </nav>
+
+        <p class="erreur__code">Erreur 404</p>
+
+        <h1>Cette page s’est égarée.</h1>
+
+        <p class="introduction">
+            Pas d’inquiétude : vous pouvez retrouver les animaux à adopter ou chercher une page du refuge.
+        </p>
+
+        <section class="recherche">
+            <h2>Rechercher sur le site</h2>
+
+            <form class="recherche__formulaire" role="search"
+                  action="/animaux.html" method="get">
+
+                <label for="recherche">Votre recherche</label>
+
+                <input type="search" id="recherche" name="q"
+                       placeholder="Ex. : Gaïa" required>
+
+                <button class="bouton" type="submit">
+                    Rechercher
+                </button>
+            </form>
+        </section>
+
+        <a class="bouton bouton--secondaire" href="/index.html">
+            Retour à l’accueil
+        </a>
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer__logo">Les Grands Prés</p>
+        <p>Refuge animalier</p>
+
+        <address class="footer__coordonnees">
+            <p>2 chemin des Grands Prés, 25550 Bavans</p>
+            <p>Accueil du public mercredi et samedi 14 h – 18 h · dimanche 10 h – 12 h</p>
+            <p><a href="mailto:adoption@refuge-lesgrandspres.fr">adoption@refuge-lesgrandspres.fr</a></p>
+            <p><a href="tel:+33353010022">03 53 01 00 22</a></p>
+        </address>
+
+        <nav aria-label="Navigation de pied de page">
+            <ul class="footer__liens">
+                <li><a href="/animaux.html">Les animaux</a></li>
+                <li><a href="/le-refuge.html">Le refuge</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+                <li><a href="/mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+
+        <p>© 2027 Les Grands Prés — association loi 1901</p>
+    </footer>
+
+</body>
+</html>

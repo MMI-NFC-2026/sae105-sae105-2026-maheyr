@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les animaux - Les Grands Prés</title>
+</head>
+<body>
+
+
+    <header class="header">
+        <a class="header__logo" href="index.html">Les Grands Prés</a>
+
+        <button class="header__bouton" type="button"
+                aria-expanded="true" aria-controls="menu" hidden>
+            Menu
+        </button>
+
+        <nav class="header__menu" id="menu" aria-label="Navigation principale">
+            <ul>
+                <li><a href="animaux.html" aria-current="page">Les animaux</a></li>
+                <li><a href="le-refuge.html">Le refuge</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="animaux">
+
+        <nav class="fil-ariane" aria-label="Fil d’Ariane">
+            <a href="index.html">Accueil</a> /
+            <span aria-current="page">Les animaux</span>
+        </nav>
+
+        <h1>Les animaux à l’adoption</h1>
+
+        <p class="introduction">
+            Tous nos animaux sont identifiés, vaccinés et, à partir de six mois, stérilisés. Les frais d’adoption couvrent une partie de ces soins.
+        </p>
+
+        <form class="filtres" action="animaux.html" method="get">
+            <fieldset>
+                <legend>Filtrer les animaux</legend>
+
+                <div class="filtres__champ">
+                    <label for="espece">Espèce</label>
+
+                    <select id="espece" name="espece">
+                        <option value="">Toutes</option>
+                        <option value="chien">Chiens</option>
+                        <option value="chat">Chats</option>
+                        <option value="lapin">Lapins</option>
+                    </select>
+                </div>
+
+                <div class="filtres__champ">
+                    <label for="age">Âge</label>
+
+                    <select id="age" name="age">
+                        <option value="">Tous</option>
+                        <option value="jeune">Jeune</option>
+                        <option value="adulte">Adulte</option>
+                        <option value="senior">Senior</option>
+                    </select>
+                </div>
+
+                <button class="bouton" type="submit">Filtrer</button>
+            </fieldset>
+        </form>
+
+        <p class="animaux__compteur" aria-live="polite">
+            6 animaux à l’adoption
+        </p>
+
+        <div class="animaux__liste">
+
+            <!-- Gaïa -->
+            <article class="carte" data-espece="chien" data-age="adulte">
+                <div class="photo">
+                    <img src="medias/item-1-gaia.webp"
+                         alt="Une chienne croisée berger au regard doux"
+                         loading="lazy">
+                </div>
+
+                <div class="carte__contenu">
+                    <p class="etiquette">Chienne</p>
+                    <h2><a href="gaia.html">Gaïa</a></h2>
+                    <p>Femelle · 4 ans</p>
+                    <p>Au refuge depuis septembre 2026</p>
+                </div>
+            </article>
+
+            <article class="carte" data-espece="chat" data-age="jeune">
+                <div class="photo">
+                    <img src="medias/item-2-tic.webp"
+                         alt="Un jeune chat tigré"
+                         loading="lazy">
+                </div>
+
+                <div class="carte__contenu">
+                    <p class="etiquette">Chat</p>
+                    <h2>Tic</h2>
+                    <p>Mâle · 8 mois</p>
+                    <p>Au refuge depuis novembre 2026</p>
+                </div>
+            </article>
+
+            <article class="carte" data-espece="lapin" data-age="adulte">
+                <div class="photo">
+                    <img src="medias/item-3-biscotte.webp"
+                         alt="Un lapin roux dans l’herbe"
+                         loading="lazy">
+                </div>
+
+                <div class="carte__contenu">
+                    <p class="etiquette">Lapine</p>
+                    <h2>Biscotte</h2>
+                    <p>Femelle · 2 ans</p>
+                    <p>Au refuge depuis octobre 2026</p>
+                </div>
+            </article>
+
+            <article class="carte" data-espece="chien" data-age="senior">
+                <div class="photo">
+                    <img src="medias/item-4-hector.webp"
+                         alt="Un vieux chien au museau gris"
+                         loading="lazy">
+                </div>
+
+                <div class="carte__contenu">
+                    <p class="etiquette">Chien</p>
+                    <h2><a href="hector.html">Hector</a></h2>
+                    <p>Mâle · 10 ans</p>
+                    <p>Au refuge depuis mai 2026</p>
+                </div>
+            </article>
+
+            <article class="carte" data-espece="chat" data-age="adulte">
+                <div class="photo">
+                    <img src="medias/item-5-plume.webp"
+                         alt="Une chatte tricolore"
+                         loading="lazy">
+                </div>
+
+                <div class="carte__contenu">
+                    <p class="etiquette">Chatte</p>
+                    <h2>Plume</h2>
+                    <p>Femelle · 6 ans</p>
+                    <p>Au refuge depuis juillet 2026</p>
+                </div>
+            </article>
+
+            <article class="carte" data-espece="chien" data-age="jeune">
+                <div class="photo">
+                    <img src="medias/item-6-rocky.webp"
+                         alt="Un jeune chien qui joue"
+                         loading="lazy">
+                </div>
+
+                <div class="carte__contenu">
+                    <p class="etiquette">Chien</p>
+                    <h2>Rocky</h2>
+                    <p>Mâle · 1 an</p>
+                    <p>Au refuge depuis décembre 2026</p>
+                </div>
+            </article>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer__logo">Les Grands Prés</p>
+        <p>Refuge animalier</p>
+
+        <address class="footer__coordonnees">
+            <p>2 chemin des Grands Prés, 25550 Bavans</p>
+            <p>Accueil du public mercredi et samedi 14 h – 18 h · dimanche 10 h – 12 h</p>
+            <p><a href="mailto:adoption@refuge-lesgrandspres.fr">adoption@refuge-lesgrandspres.fr</a></p>
+            <p><a href="tel:+33353010022">03 53 01 00 22</a></p>
+        </address>
+
+        <nav aria-label="Navigation de pied de page">
+            <ul class="footer__liens">
+                <li><a href="animaux.html">Les animaux</a></li>
+                <li><a href="le-refuge.html">Le refuge</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+
+        <p>© 2027 Les Grands Prés — association loi 1901</p>
+    </footer>
+
+</body>
+</html>

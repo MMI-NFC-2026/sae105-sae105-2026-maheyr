@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les Grands Prés - Accueil</title>
+</head>
+<body>
+
+
+    <header class="header">
+        <a class="header__logo" href="index.html">Les Grands Prés</a>
+
+        <button class="header__bouton" type="button"
+                aria-expanded="true" aria-controls="menu" hidden>
+            Menu
+        </button>
+
+        <nav class="header__menu" id="menu" aria-label="Navigation principale">
+            <ul>
+                <li><a href="animaux.html">Les animaux</a></li>
+                <li><a href="le-refuge.html">Le refuge</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="accroche">
+            <p class="etiquette">Refuge animalier</p>
+
+            <h1>Ils attendent une famille. Et si c’était la vôtre ?</h1>
+
+            <p class="accroche__texte">
+                Chiens, chats, lapins : chaque année, près de 300 animaux passent par le refuge. Tous sont soignés, identifiés et vaccinés avant de partir vers un nouveau foyer.
+            </p>
+
+            <a class="bouton" href="animaux.html">
+                Voir les animaux à adopter
+            </a>
+
+            <div class="photo">
+                <img src="medias/accroche.webp"
+                     alt="Une bénévole et un chien dans un pré">
+            </div>
+        </section>
+
+        <section class="animaux">
+            <h2>Ils cherchent un foyer</h2>
+
+            <p>
+                Des animaux de tous âges et de tous caractères. Les bénévoles les connaissent bien : demandez-leur conseil.
+            </p>
+
+            <div class="carrousel">
+                <div class="carrousel__liste" id="carrousel-animaux">
+
+                    <article class="carte">
+                        <div class="photo">
+                            <img src="medias/item-1-gaia.webp"
+                                 alt="Une chienne croisée berger au regard doux"
+                                 loading="lazy">
+                        </div>
+
+                        <div class="carte__contenu">
+                            <p class="etiquette">Chienne</p>
+                            <h3><a href="gaia.html">Gaïa</a></h3>
+                            <p>Femelle · 4 ans</p>
+                            <p>Au refuge depuis septembre 2026</p>
+                        </div>
+                    </article>
+
+                    <article class="carte">
+                        <div class="photo">
+                            <img src="medias/item-2-tic.webp"
+                                 alt="Un jeune chat tigré"
+                                 loading="lazy">
+                        </div>
+
+                        <div class="carte__contenu">
+                            <p class="etiquette">Chat</p>
+                            <h3>Tic</h3>
+                            <p>Mâle · 8 mois</p>
+                            <p>Au refuge depuis novembre 2026</p>
+                        </div>
+                    </article>
+
+                    <article class="carte">
+                        <div class="photo">
+                            <img src="medias/item-3-biscotte.webp"
+                                 alt="Un lapin roux dans l’herbe"
+                                 loading="lazy">
+                        </div>
+
+                        <div class="carte__contenu">
+                            <p class="etiquette">Lapine</p>
+                            <h3>Biscotte</h3>
+                            <p>Femelle · 2 ans</p>
+                            <p>Au refuge depuis octobre 2026</p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="carrousel__commandes" hidden>
+                    <button class="carrousel__precedent" type="button"
+                            aria-controls="carrousel-animaux">
+                        Précédent
+                    </button>
+
+                    <button class="carrousel__suivant" type="button"
+                            aria-controls="carrousel-animaux">
+                        Suivant
+                    </button>
+                </div>
+            </div>
+
+            <a class="bouton" href="animaux.html">
+                Les 6 animaux à l’adoption
+            </a>
+        </section>
+
+        <section class="adoption">
+            <h2>Adopter, comment ça se passe ?</h2>
+
+            <ol class="adoption__liste">
+                <li class="adoption__etape">
+                    <h3>Vous rencontrez l’animal</h3>
+                    <p>Au refuge, aux heures d’ouverture, autant de fois qu’il le faut.</p>
+                </li>
+
+                <li class="adoption__etape">
+                    <h3>Nous faisons connaissance</h3>
+                    <p>Un entretien pour vérifier que l’animal et votre foyer se correspondent.</p>
+                </li>
+
+                <li class="adoption__etape">
+                    <h3>Il rentre chez vous</h3>
+                    <p>Avec son carnet de santé, et notre numéro si vous avez une question.</p>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Témoignage -->
+        <figure class="temoignage">
+            <blockquote>
+                <p>
+                    « Pirate était le chat que personne ne regardait. Trois ans plus tard, c’est lui qui a adopté toute la famille. »
+                </p>
+            </blockquote>
+
+            <figcaption>Sophie, adoptante en 2023</figcaption>
+        </figure>
+
+        <section class="famille">
+            <h2>Pas prêt à adopter ? Devenez famille d’accueil</h2>
+
+            <p>
+                Accueillir un animal quelques semaines chez vous, le temps qu’il trouve sa famille, c’est libérer une place au refuge. Nourriture et soins vétérinaires sont pris en charge.
+            </p>
+
+            <a class="bouton" href="contact.html">
+                Devenir famille d’accueil
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer__logo">Les Grands Prés</p>
+        <p>Refuge animalier</p>
+
+        <address class="footer__coordonnees">
+            <p>2 chemin des Grands Prés, 25550 Bavans</p>
+            <p>Accueil du public mercredi et samedi 14 h – 18 h · dimanche 10 h – 12 h</p>
+            <p><a href="mailto:adoption@refuge-lesgrandspres.fr">adoption@refuge-lesgrandspres.fr</a></p>
+            <p><a href="tel:+33353010022">03 53 01 00 22</a></p>
+        </address>
+
+        <nav aria-label="Navigation de pied de page">
+            <ul class="footer__liens">
+                <li><a href="animaux.html">Les animaux</a></li>
+                <li><a href="le-refuge.html">Le refuge</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+
+        <p>© 2027 Les Grands Prés — association loi 1901</p>
+    </footer>
+
+</body>
+</html>

@@ -39,7 +39,7 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
 - Titre : Ils attendent une famille. Et si c’était la vôtre ?
 - Chapô : Chiens, chats, lapins : chaque année, près de 300 animaux passent par le refuge. Tous sont soignés, identifiés et vaccinés avant de partir vers un nouveau foyer.
 - Bouton : Voir les animaux à adopter
-- Photo : `medias/accroche.jpg` — une bénévole et un chien dans un pré, lumière douce.
+- Photo : `medias/accroche.webp` — une bénévole et un chien dans un pré, lumière douce.
 
 **La liste**
 - Titre : Ils cherchent un foyer
@@ -49,17 +49,17 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
     - Étiquette : Chienne
     - Ligne 1 : Femelle · 4 ans
     - Ligne 2 : Au refuge depuis septembre 2026
-    - Photo : `medias/item-1-gaia.jpg` — une chienne croisée berger, regard doux
+    - Photo : `medias/item-1-gaia.webp` — une chienne croisée berger, regard doux
   - **Tic**
     - Étiquette : Chat
     - Ligne 1 : Mâle · 8 mois
     - Ligne 2 : Au refuge depuis novembre 2026
-    - Photo : `medias/item-2-tic.jpg` — un jeune chat tigré
+    - Photo : `medias/item-2-tic.webp` — un jeune chat tigré
   - **Biscotte**
     - Étiquette : Lapine
     - Ligne 1 : Femelle · 2 ans
     - Ligne 2 : Au refuge depuis octobre 2026
-    - Photo : `medias/item-3-biscotte.jpg` — un lapin roux dans l’herbe
+    - Photo : `medias/item-3-biscotte.webp` — un lapin roux dans l’herbe
 - Bouton : Les 6 animaux à l’adoption
 
 **Adopter, comment ça se passe ?**
@@ -94,32 +94,32 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
   - Étiquette : Chienne
   - Ligne 1 : Femelle · 4 ans
   - Ligne 2 : Au refuge depuis septembre 2026
-  - Photo : `medias/item-1-gaia.jpg` — une chienne croisée berger, regard doux
+  - Photo : `medias/item-1-gaia.webp` — une chienne croisée berger, regard doux
 - **Tic**
   - Étiquette : Chat
   - Ligne 1 : Mâle · 8 mois
   - Ligne 2 : Au refuge depuis novembre 2026
-  - Photo : `medias/item-2-tic.jpg` — un jeune chat tigré
+  - Photo : `medias/item-2-tic.webp` — un jeune chat tigré
 - **Biscotte**
   - Étiquette : Lapine
   - Ligne 1 : Femelle · 2 ans
   - Ligne 2 : Au refuge depuis octobre 2026
-  - Photo : `medias/item-3-biscotte.jpg` — un lapin roux dans l’herbe
+  - Photo : `medias/item-3-biscotte.webp` — un lapin roux dans l’herbe
 - **Hector**
   - Étiquette : Chien
   - Ligne 1 : Mâle · 10 ans
   - Ligne 2 : Au refuge depuis mai 2026
-  - Photo : `medias/item-4-hector.jpg` — un vieux chien au museau gris
+  - Photo : `medias/item-4-hector.webp` — un vieux chien au museau gris
 - **Plume**
   - Étiquette : Chatte
   - Ligne 1 : Femelle · 6 ans
   - Ligne 2 : Au refuge depuis juillet 2026
-  - Photo : `medias/item-5-plume.jpg` — une chatte tricolore (écaille)
+  - Photo : `medias/item-5-plume.webp` — une chatte tricolore (écaille)
 - **Rocky**
   - Étiquette : Chien
   - Ligne 1 : Mâle · 1 an
   - Ligne 2 : Au refuge depuis décembre 2026
-  - Photo : `medias/item-6-rocky.jpg` — un jeune chien qui joue
+  - Photo : `medias/item-6-rocky.webp` — un jeune chien qui joue
 
 ## Fiche 1 — `gaia.html`
 
@@ -127,7 +127,7 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
 - Étiquette : Chienne
 - Titre : Gaïa
 - Chapô : Une croisée berger de quatre ans, douce et un peu timide au premier abord. Il lui faut deux rencontres pour vous adopter ; après, elle ne vous quitte plus.
-- Photo : `medias/item-1-gaia.jpg` — une chienne croisée berger, regard doux
+- Photo : `medias/item-1-gaia.webp` — une chienne croisée berger, regard doux
   - Légende : Gaïa adore les longues balades dans le pré du refuge.
 
 **Infos pratiques**
@@ -149,15 +149,15 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
 Une famille calme, présente une bonne partie de la journée, sans chat. Des enfants ? Oui, s’ils ont plus de six ans et respectent son rythme.
 
 **En images**
-- Photo : `medias/fiche-1-galerie-1.jpg` — un chien qui court dans un pré
-- Photo : `medias/fiche-1-galerie-2.jpg` — une bénévole qui caresse un chien
+- Photo : `medias/fiche-1-galerie-1.webp` — un chien qui court dans un pré
+- Photo : `medias/fiche-1-galerie-2.webp` — une bénévole qui caresse un chien
 
 **Un autre compagnon ?**
 - **Hector**
   - Étiquette : Chien
   - Ligne 1 : Mâle · 10 ans
   - Ligne 2 : Au refuge depuis mai 2026
-  - Photo : `medias/item-4-hector.jpg` — un vieux chien au museau gris
+  - Photo : `medias/item-4-hector.webp` — un vieux chien au museau gris
 
 ## Fiche 2 — `hector.html`
 
@@ -165,7 +165,7 @@ Une famille calme, présente une bonne partie de la journée, sans chat. Des enf
 - Étiquette : Chien
 - Titre : Hector
 - Chapô : Dix ans, une barbe grise et un calme à toute épreuve. Hector a passé sa vie avec une dame partie en maison de retraite : il cherche un canapé pour ses vieux jours.
-- Photo : `medias/item-4-hector.jpg` — un vieux chien au museau gris
+- Photo : `medias/item-4-hector.webp` — un vieux chien au museau gris
   - Légende : Hector, sa sieste et sa couverture préférée.
 
 **Infos pratiques**
@@ -187,15 +187,15 @@ Une famille calme, présente une bonne partie de la journée, sans chat. Des enf
 Un appartement lui convient très bien, de préférence sans trop d’escaliers. Idéal pour une personne retraitée ou une famille tranquille.
 
 **En images**
-- Photo : `medias/fiche-2-galerie-1.jpg` — un vieux chien couché sur une couverture
-- Photo : `medias/fiche-2-galerie-2.jpg` — un chien et son maître sur un banc
+- Photo : `medias/fiche-2-galerie-1.webp` — un vieux chien couché sur une couverture
+- Photo : `medias/fiche-2-galerie-2.webp` — un chien et son maître sur un banc
 
 **Un autre compagnon ?**
 - **Gaïa**
   - Étiquette : Chienne
   - Ligne 1 : Femelle · 4 ans
   - Ligne 2 : Au refuge depuis septembre 2026
-  - Photo : `medias/item-1-gaia.jpg` — une chienne croisée berger, regard doux
+  - Photo : `medias/item-1-gaia.webp` — une chienne croisée berger, regard doux
 
 ## Le refuge — `le-refuge.html`
 
