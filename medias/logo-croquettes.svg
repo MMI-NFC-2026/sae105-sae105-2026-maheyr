@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="titre"><title id="titre">Croquettes &amp; Cie</title>
+<defs><mask id="gravure" maskUnits="userSpaceOnUse" x="-150" y="-120" width="300" height="300"><rect x="-150" y="-120" width="300" height="300" fill="white"/><ellipse cy="0" rx="100" ry="15"/><path d="M-86 31 Q-68 44 -42 47" fill="none" stroke="black" stroke-width="5" stroke-linecap="round"/><g transform="translate(24 43) rotate(5)"><path d="M-10 5 Q-17 13 -10 17 Q-6 19 0 16 Q8 20 12 16 Q17 11 9 4 Q0 -8 -10 5Z"/><ellipse cx="-15" cy="-2" rx="4" ry="6" transform="rotate(-23 -15 -2)"/><ellipse cx="-4" cy="-10" rx="4.3" ry="6"/><ellipse cx="7" cy="-9" rx="4.3" ry="6"/><ellipse cx="16" cy="-1" rx="4" ry="6" transform="rotate(23 16 -1)"/></g></mask></defs>
+<g fill="#141414" transform="translate(321 172) rotate(-8)">
+<path mask="url(#gravure)" d="M-119 0 C-119 -33 119 -33 119 0 Q119 8 111 13 Q101 56 65 78 Q53 85 48 86 L48 90 Q46 99 0 99 Q-46 99 -48 90 L-48 86 Q-97 68 -111 13 Q-119 8 -119 0Z"/>
+</g>
+<text x="320" y="346" text-anchor="middle" fill="#141414" font-family="Trebuchet MS, Arial, sans-serif" font-weight="700" font-size="61" letter-spacing="-2.5">Croquettes <tspan font-family="Georgia, serif" font-style="italic" font-size="56">&amp;</tspan> Cie</text></svg>

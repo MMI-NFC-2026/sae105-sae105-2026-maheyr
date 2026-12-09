@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="420" viewBox="0 0 520 420" role="img" aria-labelledby="titre"><title id="titre">Clinique vétérinaire des Tilleuls</title>
+<defs><mask id="chien" maskUnits="userSpaceOnUse" x="0" y="0" width="320" height="300"><rect width="320" height="300" fill="white"/><path d="M56 293 Q78 267 103 240 Q112 227 110 214 Q78 218 60 207 Q44 197 42 177 Q41 170 49 169 L88 164 Q99 162 104 149 Q113 118 140 111 Q170 102 192 118 Q214 133 219 160 Q225 199 239 223 L254 293Z" fill="black"/></mask></defs>
+<g transform="translate(113 12)" fill="#111">
+<path mask="url(#chien)" d="M73 286 Q49 262 35 219 L9 134 Q5 118 16 114 Q26 111 33 126 L59 177 L36 62 Q32 45 45 41 Q57 38 62 56 L91 150 L69 25 Q66 8 79 5 Q92 3 97 20 L127 142 L118 42 Q117 25 130 23 Q142 22 148 40 L204 168 Q213 190 225 174 L252 133 Q265 112 277 119 Q287 125 279 143 L248 224 Q236 259 218 286Z"/>
+<path d="M43 170 Q54 166 62 169 Q66 173 59 181 Q54 187 49 185 Q43 182 43 170Z"/><circle cx="125" cy="147" r="4.3"/>
+<path d="M168 125 Q187 123 198 145 Q206 162 201 185 Q198 202 189 205 Q179 207 174 193 Q167 170 168 153 Q168 140 164 132 Q162 127 168 125Z"/>
+</g><g fill="#111" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600"><text x="260" y="354" font-size="38">Clinique vétérinaire</text><text x="260" y="397" font-size="38">des Tilleuls</text></g></svg>
