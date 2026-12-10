@@ -12,7 +12,8 @@
     <!-- Code généré avec Copilot SDK dans VS Code.
          Modèle : identifiant exact non communiqué dans cette session.
          Prompt : « Intégrer uniquement les icônes pertinentes de medias/icons dans les huit pages HTML selon les contraintes fournies. »
-         Prompt complémentaire : « Ajouter les classes BEM manquantes aux en-têtes, pieds de page, icônes et cartes animales à partir des styles existants, sans modifier le CSS ni le JavaScript. » -->
+         Prompt complémentaire : « Ajouter les classes BEM manquantes aux en-têtes, pieds de page, icônes et cartes animales à partir des styles existants, sans modifier le CSS ni le JavaScript. »
+         Prompt complémentaire : « Ajouter infos__terme et infos__valeur aux cinq termes/valeurs, et fiche__legende à la légende de la photo principale, uniquement dans gaia.html et hector.html. » -->
 
     <header class="header">
         <a class="header__logo" href="index.html">Les Grands Prés</a>
@@ -54,7 +55,7 @@
                      alt="Un vieux chien au museau gris">
             </div>
 
-            <figcaption>
+            <figcaption class="fiche__legende">
                 Hector, sa sieste et sa couverture préférée.
             </figcaption>
         </figure>
@@ -63,20 +64,20 @@
             <h2><img class="infos__icone icone" src="medias/icons/groupe.svg" alt=""> Infos pratiques</h2>
 
             <dl class="infos__liste">
-                <dt>Espèce</dt>
-                <dd>Chien, griffon</dd>
+                <dt class="infos__terme">Espèce</dt>
+                <dd class="infos__valeur">Chien, griffon</dd>
 
-                <dt>Âge</dt>
-                <dd>10 ans</dd>
+                <dt class="infos__terme">Âge</dt>
+                <dd class="infos__valeur">10 ans</dd>
 
-                <dt>Sexe</dt>
-                <dd>Mâle, castré</dd>
+                <dt class="infos__terme">Sexe</dt>
+                <dd class="infos__valeur">Mâle, castré</dd>
 
-                <dt>Ententes</dt>
-                <dd>Bon avec les enfants, les chiens et les chats</dd>
+                <dt class="infos__terme">Ententes</dt>
+                <dd class="infos__valeur">Bon avec les enfants, les chiens et les chats</dd>
 
-                <dt>Frais d’adoption</dt>
-                <dd>80 € (tarif senior)</dd>
+                <dt class="infos__terme">Frais d’adoption</dt>
+                <dd class="infos__valeur">80 € (tarif senior)</dd>
             </dl>
 
             <a class="bouton" href="contact.html">

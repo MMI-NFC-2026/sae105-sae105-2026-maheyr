@@ -482,3 +482,322 @@ main {
     background-color: var(--surface-secondaire);
     border-radius: var(--rayon-moyen);
 }
+
+
+.fil-ariane {
+    font-size: var(--taille-14);
+    color: var(--texte-secondaire);
+    line-height: 2;
+}
+
+
+.introduction {
+    font-size: var(--taille-20);
+    color: var(--texte-secondaire);
+}
+
+
+.filtres {
+    padding: var(--espace-16);
+    background-color: var(--surface-secondaire);
+    border-radius: var(--rayon-moyen);
+}
+
+.filtres__groupe {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+    margin: 0;
+    padding: 0;
+    border: none;
+    min-width: 0;
+}
+
+.filtres__titre {
+    font-family: var(--police-titre);
+    font-size: var(--taille-20);
+    font-weight: 600;
+    margin-bottom: var(--espace-16);
+}
+
+.filtres__champ {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-8);
+}
+
+
+.fiche__figure {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-8);
+}
+
+.fiche__legende {
+    color: var(--texte-secondaire);
+    font-size: var(--taille-14);
+}
+
+.infos {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+    padding: var(--espace-16);
+    background-color: var(--surface-secondaire);
+    border-radius: var(--rayon-moyen);
+}
+
+.infos__liste {
+    margin: 0;
+}
+
+.infos__terme {
+    font-weight: 700;
+    margin-top: var(--espace-12);
+}
+
+.infos__valeur {
+    margin: var(--espace-4) 0;
+    padding-bottom: var(--espace-8);
+    border-bottom: 1px solid var(--bordure);
+}
+
+.fiche__description,
+.fiche__foyer,
+.compagnon {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+}
+
+.galerie {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+}
+
+.galerie__liste {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espace-12);
+}
+
+.galerie__photo {
+    flex: 1 1 8rem;
+    min-width: 0;
+}
+
+.galerie__image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+/* VIDEO */
+
+.video {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-8);
+}
+
+.video__lecteur {
+    width: 100%;
+    border-radius: var(--rayon-moyen);
+    overflow: hidden;
+}
+
+.video__legende {
+    color: var(--texte-secondaire);
+    font-size: var(--taille-14);
+}
+
+
+.histoire {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+}
+
+
+.equipe {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+}
+
+.equipe__liste {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-12);
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.equipe__membre {
+    padding: var(--espace-16);
+    background-color: var(--surface-secondaire);
+    border-radius: var(--rayon-moyen);
+}
+
+
+.partenaires {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+}
+
+.partenaires__liste {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espace-12);
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.partenaire {
+    display: flex;
+    flex: 1 1 40%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--espace-12);
+    padding: var(--espace-16);
+    min-width: 0;
+    background-color: var(--surface-secondaire);
+    border-radius: var(--rayon-moyen);
+    text-align: center;
+}
+
+.partenaire__logo {
+    width: 100%;
+    max-width: 7rem;
+    height: 5rem;
+    object-fit: contain;
+}
+
+.partenaire__nom {
+    font-size: var(--taille-14);
+    font-weight: 700;
+}
+
+
+.formulaire,
+.recherche__formulaire {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+}
+
+.formulaire__champ {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-8);
+}
+
+.formulaire__aide {
+    color: var(--texte-secondaire);
+    font-size: var(--taille-14);
+}
+
+.formulaire__consentement {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--espace-12);
+}
+
+
+.champ {
+    width: 100%;
+    min-height: 3rem;
+    padding: var(--espace-12);
+    background-color: var(--surface-champ);
+    color: var(--texte-principal);
+    border: 1px solid var(--texte-secondaire);
+    border-radius: var(--rayon-petit);
+}
+
+.champ--message {
+    min-height: 9rem;
+    resize: vertical;
+}
+
+.champ__label {
+    font-weight: 700;
+}
+
+.case-a-cocher {
+    width: 1.25rem;
+    height: 1.25rem;
+    flex-shrink: 0;
+    accent-color: var(--accent);
+}
+
+.consentement__label {
+    min-height: 2.75rem;
+}
+
+
+.coordonnees {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+}
+
+.coordonnees__adresse {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-12);
+    overflow-wrap: anywhere;
+}
+
+.coordonnees__plan {
+    border: 1px solid var(--bordure);
+    border-radius: var(--rayon-moyen);
+    overflow: hidden;
+}
+
+.coordonnees__image {
+    width: 100%;
+    height: auto;
+}
+
+.mentions {
+    overflow-wrap: anywhere;
+}
+
+.mentions__section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+}
+
+.mentions__credits {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-12);
+    padding-left: var(--espace-20);
+    margin: 0;
+}
+
+
+.erreur {
+    min-height: 60vh;
+}
+
+.erreur__code {
+    font-family: var(--police-titre);
+    font-size: var(--taille-32);
+    font-weight: 800;
+    color: var(--accent);
+}
+
+.recherche {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+    padding: var(--espace-16);
+    background-color: var(--surface-secondaire);
+    border-radius: var(--rayon-moyen);
+}
