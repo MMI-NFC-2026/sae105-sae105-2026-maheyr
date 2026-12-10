@@ -11,7 +11,8 @@
 
     <!-- Code généré avec Copilot SDK dans VS Code.
          Modèle : identifiant exact non communiqué dans cette session.
-         Prompt : « Intégrer uniquement les icônes pertinentes de medias/icons dans les huit pages HTML selon les contraintes fournies. » -->
+         Prompt : « Intégrer uniquement les icônes pertinentes de medias/icons dans les huit pages HTML selon les contraintes fournies. »
+         Prompt complémentaire : « Ajouter les classes BEM manquantes aux en-têtes, pieds de page, icônes et cartes animales à partir des styles existants, sans modifier le CSS ni le JavaScript. » -->
 
     <header class="header">
         <a class="header__logo" href="index.html">Les Grands Prés</a>
@@ -22,11 +23,11 @@
         </button>
 
         <nav class="header__menu" id="menu" aria-label="Navigation principale">
-            <ul>
-                <li><a href="animaux.html">Les animaux</a></li>
-                <li><a href="le-refuge.html">Le refuge</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            <ul class="header__liens">
+                <li><a class="header__lien" href="animaux.html">Les animaux</a></li>
+                <li><a class="header__lien" href="le-refuge.html">Le refuge</a></li>
+                <li><a class="header__lien" href="contact.html">Contact</a></li>
+                <li><a class="header__lien" href="mentions-legales.html">Mentions légales</a></li>
             </ul>
         </nav>
     </header>
@@ -63,47 +64,47 @@
                 <div class="carrousel__liste" id="carrousel-animaux">
 
                     <article class="carte">
-                        <div class="photo">
-                            <img src="medias/item-1-gaia.webp"
+                        <div class="photo carte__visuel">
+                            <img class="carte__image" src="medias/item-1-gaia.webp"
                                  alt="Une chienne croisée berger au regard doux"
                                  loading="lazy">
                         </div>
 
                         <div class="carte__contenu">
                             <p class="etiquette">Chienne</p>
-                            <h3><a href="gaia.html">Gaïa</a></h3>
+                            <h3 class="carte__titre"><a href="gaia.html">Gaïa</a></h3>
                             <p>Femelle · 4 ans</p>
-                            <p>Au refuge depuis septembre 2026</p>
+                            <p class="carte__date">Au refuge depuis septembre 2026</p>
                         </div>
                     </article>
 
                     <article class="carte">
-                        <div class="photo">
-                            <img src="medias/item-2-tic.webp"
+                        <div class="photo carte__visuel">
+                            <img class="carte__image" src="medias/item-2-tic.webp"
                                  alt="Un jeune chat tigré"
                                  loading="lazy">
                         </div>
 
                         <div class="carte__contenu">
                             <p class="etiquette">Chat</p>
-                            <h3>Tic</h3>
+                            <h3 class="carte__titre">Tic</h3>
                             <p>Mâle · 8 mois</p>
-                            <p>Au refuge depuis novembre 2026</p>
+                            <p class="carte__date">Au refuge depuis novembre 2026</p>
                         </div>
                     </article>
 
                     <article class="carte">
-                        <div class="photo">
-                            <img src="medias/item-3-biscotte.webp"
+                        <div class="photo carte__visuel">
+                            <img class="carte__image" src="medias/item-3-biscotte.webp"
                                  alt="Un lapin roux dans l’herbe"
                                  loading="lazy">
                         </div>
 
                         <div class="carte__contenu">
                             <p class="etiquette">Lapine</p>
-                            <h3>Biscotte</h3>
+                            <h3 class="carte__titre">Biscotte</h3>
                             <p>Femelle · 2 ans</p>
-                            <p>Au refuge depuis octobre 2026</p>
+                            <p class="carte__date">Au refuge depuis octobre 2026</p>
                         </div>
                     </article>
 
@@ -118,7 +119,7 @@
                     <button class="carrousel__suivant" type="button"
                             aria-controls="carrousel-animaux">
                         Suivant
-                        <img class="carrousel__icone" src="medias/icons/calendrier.svg" alt="">
+                        <img class="carrousel__icone icone" src="medias/icons/calendrier.svg" alt="">
                     </button>
                 </div>
             </div>
@@ -179,18 +180,18 @@
         <p>Refuge animalier</p>
 
         <address class="footer__coordonnees">
-            <p><img class="footer__icone" src="medias/icons/horloge.svg" alt=""> 2 chemin des Grands Prés, 25550 Bavans</p>
-            <p><img class="footer__icone" src="medias/icons/cle.svg" alt=""> Accueil du public mercredi et samedi 14 h – 18 h · dimanche 10 h – 12 h</p>
-            <p><img class="footer__icone" src="medias/icons/telephone.svg" alt=""> <a href="mailto:adoption@refuge-lesgrandspres.fr">adoption@refuge-lesgrandspres.fr</a></p>
-            <p><img class="footer__icone" src="medias/icons/lecture.svg" alt=""> <a href="tel:+33353010022">03 53 01 00 22</a></p>
+            <p class="footer__ligne"><img class="footer__icone icone" src="medias/icons/horloge.svg" alt=""> 2 chemin des Grands Prés, 25550 Bavans</p>
+            <p class="footer__ligne"><img class="footer__icone icone" src="medias/icons/cle.svg" alt=""> Accueil du public mercredi et samedi 14 h – 18 h · dimanche 10 h – 12 h</p>
+            <p class="footer__ligne"><img class="footer__icone icone" src="medias/icons/telephone.svg" alt=""> <a href="mailto:adoption@refuge-lesgrandspres.fr">adoption@refuge-lesgrandspres.fr</a></p>
+            <p class="footer__ligne"><img class="footer__icone icone" src="medias/icons/lecture.svg" alt=""> <a href="tel:+33353010022">03 53 01 00 22</a></p>
         </address>
 
         <nav aria-label="Navigation de pied de page">
             <ul class="footer__liens">
-                <li><a href="animaux.html">Les animaux</a></li>
-                <li><a href="le-refuge.html">Le refuge</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a href="mentions-legales.html">Mentions légales</a></li>
+                <li><a class="footer__lien" href="animaux.html">Les animaux</a></li>
+                <li><a class="footer__lien" href="le-refuge.html">Le refuge</a></li>
+                <li><a class="footer__lien" href="contact.html">Contact</a></li>
+                <li><a class="footer__lien" href="mentions-legales.html">Mentions légales</a></li>
             </ul>
         </nav>
 
