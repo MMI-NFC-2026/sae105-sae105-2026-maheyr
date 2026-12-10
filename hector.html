@@ -13,7 +13,8 @@
          Modèle : identifiant exact non communiqué dans cette session.
          Prompt : « Intégrer uniquement les icônes pertinentes de medias/icons dans les huit pages HTML selon les contraintes fournies. »
          Prompt complémentaire : « Ajouter les classes BEM manquantes aux en-têtes, pieds de page, icônes et cartes animales à partir des styles existants, sans modifier le CSS ni le JavaScript. »
-         Prompt complémentaire : « Ajouter infos__terme et infos__valeur aux cinq termes/valeurs, et fiche__legende à la légende de la photo principale, uniquement dans gaia.html et hector.html. » -->
+         Prompt complémentaire : « Ajouter infos__terme et infos__valeur aux cinq termes/valeurs, et fiche__legende à la légende de la photo principale, uniquement dans gaia.html et hector.html. »
+         Prompt complémentaire : « Vérifier exhaustivement les sélecteurs CSS et ajouter les seules classes HTML nécessaires, sans modifier les autres contenus, CSS ou JavaScript. » -->
 
     <header class="header">
         <a class="header__logo" href="index.html">Les Grands Prés</a>
@@ -51,7 +52,7 @@
 
         <figure class="fiche__figure">
             <div class="photo">
-                <img src="medias/item-4-hector.webp"
+                <img class="photo__image" src="medias/item-4-hector.webp"
                      alt="Un vieux chien au museau gris">
             </div>
 
@@ -108,14 +109,14 @@
             <h2>En images</h2>
 
             <div class="galerie__liste">
-                <div class="photo">
-                    <img src="medias/fiche-2-galerie-1.webp"
+                <div class="photo galerie__photo">
+                    <img class="photo__image galerie__image" src="medias/fiche-2-galerie-1.webp"
                          alt="Un vieux chien couché sur une couverture"
                          loading="lazy">
                 </div>
 
-                <div class="photo">
-                    <img src="medias/fiche-2-galerie-2.webp"
+                <div class="photo galerie__photo">
+                    <img class="photo__image galerie__image" src="medias/fiche-2-galerie-2.webp"
                          alt="Un chien et son maître sur un banc"
                          loading="lazy">
                 </div>

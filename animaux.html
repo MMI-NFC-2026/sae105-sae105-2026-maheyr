@@ -12,7 +12,8 @@
     <!-- Code généré avec Copilot SDK dans VS Code.
          Modèle : identifiant exact non communiqué dans cette session.
          Prompt : « Intégrer uniquement les icônes pertinentes de medias/icons dans les huit pages HTML selon les contraintes fournies. »
-         Prompt complémentaire : « Ajouter les classes BEM manquantes aux en-têtes, pieds de page, icônes et cartes animales à partir des styles existants, sans modifier le CSS ni le JavaScript. » -->
+         Prompt complémentaire : « Ajouter les classes BEM manquantes aux en-têtes, pieds de page, icônes et cartes animales à partir des styles existants, sans modifier le CSS ni le JavaScript. »
+         Prompt complémentaire : « Vérifier exhaustivement les sélecteurs CSS et ajouter les seules classes HTML nécessaires, sans modifier les autres contenus, CSS ou JavaScript. » -->
 
     <header class="header">
         <a class="header__logo" href="index.html">Les Grands Prés</a>
@@ -46,13 +47,13 @@
         </p>
 
         <form class="filtres" action="animaux.html" method="get">
-            <fieldset>
-                <legend>Filtrer les animaux</legend>
+            <fieldset class="filtres__groupe">
+                <legend class="filtres__titre">Filtrer les animaux</legend>
 
                 <div class="filtres__champ">
-                    <label for="espece">Espèce</label>
+                    <label class="champ__label" for="espece">Espèce</label>
 
-                    <select id="espece" name="espece">
+                    <select class="champ" id="espece" name="espece">
                         <option value="">Toutes</option>
                         <option value="chien">Chiens</option>
                         <option value="chat">Chats</option>
@@ -61,9 +62,9 @@
                 </div>
 
                 <div class="filtres__champ">
-                    <label for="age">Âge</label>
+                    <label class="champ__label" for="age">Âge</label>
 
-                    <select id="age" name="age">
+                    <select class="champ" id="age" name="age">
                         <option value="">Tous</option>
                         <option value="jeune">Jeune</option>
                         <option value="adulte">Adulte</option>

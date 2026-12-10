@@ -12,7 +12,8 @@
     <!-- Code généré avec Copilot SDK dans VS Code.
          Modèle : identifiant exact non communiqué dans cette session.
          Prompt : « Intégrer uniquement les icônes pertinentes de medias/icons dans les huit pages HTML selon les contraintes fournies. »
-         Prompt complémentaire : « Ajouter les classes BEM manquantes aux en-têtes, pieds de page, icônes et cartes animales à partir des styles existants, sans modifier le CSS ni le JavaScript. » -->
+         Prompt complémentaire : « Ajouter les classes BEM manquantes aux en-têtes, pieds de page, icônes et cartes animales à partir des styles existants, sans modifier le CSS ni le JavaScript. »
+         Prompt complémentaire : « Vérifier exhaustivement les sélecteurs CSS et ajouter les seules classes HTML nécessaires, sans modifier les autres contenus, CSS ou JavaScript. » -->
 
     <header class="header">
         <a class="header__logo" href="/index.html">Les Grands Prés</a>
@@ -53,9 +54,9 @@
             <form class="recherche__formulaire" role="search"
                   action="/animaux.html" method="get">
 
-                <label for="recherche">Votre recherche</label>
+                <label class="champ__label" for="recherche">Votre recherche</label>
 
-                <input type="search" id="recherche" name="q"
+                <input class="champ" type="search" id="recherche" name="q"
                        placeholder="Ex. : Gaïa" required>
 
                 <button class="bouton" type="submit">

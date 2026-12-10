@@ -12,7 +12,8 @@
     <!-- Code généré avec Copilot SDK dans VS Code.
          Modèle : identifiant exact non communiqué dans cette session.
          Prompt : « Intégrer uniquement les icônes pertinentes de medias/icons dans les huit pages HTML selon les contraintes fournies. »
-         Prompt complémentaire : « Ajouter les classes BEM manquantes aux en-têtes, pieds de page, icônes et cartes animales à partir des styles existants, sans modifier le CSS ni le JavaScript. » -->
+         Prompt complémentaire : « Ajouter les classes BEM manquantes aux en-têtes, pieds de page, icônes et cartes animales à partir des styles existants, sans modifier le CSS ni le JavaScript. »
+         Prompt complémentaire : « Vérifier exhaustivement les sélecteurs CSS et ajouter les seules classes HTML nécessaires, sans modifier les autres contenus, CSS ou JavaScript. » -->
 
     <header class="header">
         <a class="header__logo" href="index.html">Les Grands Prés</a>
@@ -50,7 +51,7 @@
                 <p>Vidéo à venir</p>
             </div>
 
-            <figcaption>
+            <figcaption class="video__legende">
                 Une journée au refuge — 1 min 45, sous-titrée
             </figcaption>
         </figure>
@@ -69,10 +70,10 @@
 
         <figure class="temoignage">
             <blockquote>
-                <p>« Un refuge qui marche bien, c’est un refuge qui se vide. »</p>
+                <p class="temoignage__citation">« Un refuge qui marche bien, c’est un refuge qui se vide. »</p>
             </blockquote>
 
-            <figcaption>— Jean-Marc Faivre, président</figcaption>
+            <figcaption class="temoignage__auteur">— Jean-Marc Faivre, président</figcaption>
         </figure>
 
         <section class="equipe">

@@ -801,3 +801,52 @@ main {
     background-color: var(--surface-secondaire);
     border-radius: var(--rayon-moyen);
 }
+/* ================================================== */
+
+[hidden] {
+    display: none;
+}
+
+.texte-secondaire {
+    color: var(--texte-secondaire);
+}
+
+.texte-centre {
+    text-align: center;
+}
+
+
+@media (max-width: 22rem) {
+
+    h1 {
+        font-size: var(--taille-32);
+    }
+
+    h2 {
+        font-size: var(--taille-24);
+    }
+
+    main {
+        padding-left: var(--espace-12);
+        padding-right: var(--espace-12);
+    }
+
+    .partenaire {
+        flex-basis: 100%;
+    }
+
+    .header__logo {
+        font-size: var(--taille-16);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .header__menu,
+    .bouton,
+    .carrousel__liste {
+        transition: none;
+        animation: none;
+        scroll-behavior: auto;
+    }
+}
