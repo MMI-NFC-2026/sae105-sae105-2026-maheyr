@@ -37,3 +37,104 @@
 }
 
 
+/* ================================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--surface-principale);
+    color: var(--texte-principal);
+    font-family: var(--police-texte);
+    font-size: var(--taille-16);
+    line-height: 1.5;
+}
+
+
+h1,
+h2,
+h3,
+h4 {
+    margin: 0;
+    font-family: var(--police-titre);
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: var(--taille-40);
+    font-weight: 800;
+}
+
+h2 {
+    font-size: var(--taille-32);
+    font-weight: 800;
+}
+
+h3 {
+    font-size: var(--taille-24);
+    font-weight: 600;
+}
+
+h4 {
+    font-size: var(--taille-20);
+    font-weight: 600;
+}
+
+
+p {
+    margin: 0;
+}
+
+a {
+    color: inherit;
+}
+
+address {
+    font-style: normal;
+}
+
+
+img,
+video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+figure,
+blockquote {
+    margin: 0;
+}
+
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-24);
+    padding: var(--espace-24) var(--espace-16);
+    max-width: 42rem;
+    margin: auto;
+}
+
