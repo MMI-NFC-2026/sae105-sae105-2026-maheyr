@@ -341,3 +341,144 @@ main {
     color: var(--texte-secondaire);
     font-size: var(--taille-14);
 }
+
+.accroche {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+}
+
+.accroche__texte {
+    font-size: var(--taille-20);
+    color: var(--texte-secondaire);
+}
+
+.accroche__image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+
+.photo {
+    background-color: var(--surface-etiquette);
+    border-radius: var(--rayon-moyen);
+    overflow: hidden;
+}
+
+.photo__image,
+.carte__image,
+.accroche__image {
+    display: block;
+    width: 100%;
+    filter: grayscale(100%);
+    mix-blend-mode: multiply;
+}
+
+
+.carrousel {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+    min-width: 0;
+}
+
+.carrousel__liste {
+    display: flex;
+    gap: var(--espace-16);
+    overflow-x: auto;
+    padding: var(--espace-4);
+}
+
+.carrousel__carte {
+    flex: 0 0 85%;
+}
+
+.carrousel__commandes:not([hidden]) {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--espace-12);
+}
+
+.carrousel__precedent,
+.carrousel__suivant {
+    min-height: 3rem;
+    padding: var(--espace-12);
+    background-color: transparent;
+    color: var(--texte-principal);
+    border: 1px solid var(--texte-principal);
+    border-radius: var(--rayon-moyen);
+}
+
+
+.animaux {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+}
+
+.animaux__liste {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-24);
+}
+
+.animaux__compteur {
+    font-size: var(--taille-14);
+    color: var(--texte-secondaire);
+}
+
+.adoption {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-24);
+}
+
+.adoption__liste {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+    padding-left: var(--espace-32);
+    margin: 0;
+}
+
+.adoption__etape {
+    padding: var(--espace-16);
+    background-color: var(--surface-secondaire);
+    border-radius: var(--rayon-moyen);
+}
+
+.adoption__etape::marker {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+
+.temoignage {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+    padding: var(--espace-24);
+    background-color: var(--surface-inverse);
+    color: var(--surface-principale);
+    border-radius: var(--rayon-moyen);
+}
+
+.temoignage__citation {
+    font-family: var(--police-titre);
+    font-size: var(--taille-24);
+    font-weight: 600;
+}
+
+.temoignage__auteur {
+    font-size: var(--taille-14);
+}
+
+.famille {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+    padding: var(--espace-24);
+    background-color: var(--surface-secondaire);
+    border-radius: var(--rayon-moyen);
+}
