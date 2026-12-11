@@ -14,7 +14,8 @@
          Modèle : identifiant exact non communiqué dans cette session.
          Prompt : « Intégrer uniquement les icônes pertinentes de medias/icons dans les huit pages HTML selon les contraintes fournies. »
          Prompt complémentaire : « Ajouter les classes BEM manquantes aux en-têtes, pieds de page, icônes et cartes animales à partir des styles existants, sans modifier le CSS ni le JavaScript. »
-         Prompt complémentaire : « Déclarer localement les polices variables de la charte, utiliser leurs plages de graisses et documenter leurs sources et licences vérifiées. » -->
+         Prompt complémentaire : « Déclarer localement les polices variables de la charte, utiliser leurs plages de graisses et documenter leurs sources et licences vérifiées. »
+         Prompt complémentaire : « Finaliser ces mentions légales à partir de CONTENU.md et CREDITS.md, vérifier l’hébergement et le fonctionnement du formulaire, documenter les ressources connues et signaler les informations manquantes sans modifier les autres fichiers. » -->
 
     <header class="header">
         <a class="header__logo" href="index.html">
@@ -51,24 +52,37 @@
             <h2>Éditeur du site</h2>
 
             <p>
-                Association Les Grands Prés, loi 1901, 2 chemin des Grands Prés, 25550 Bavans. Directeur de la publication : Jean-Marc Faivre.
+                Association Les Grands Prés, loi 1901, 2 chemin des Grands Prés, 25550 Bavans. Directeur de la publication : Jean-Marc Faivre. Les Grands Prés est un client fictif dans le cadre d’un projet universitaire.
             </p>
         </section>
 
         <section class="mentions__section">
             <h2>Hébergement</h2>
 
-            <p>Pas encore.</p>
+            <p>Hébergement prévu pour le rendu par <a href="https://www.netlify.com/">Netlify, Inc.</a>.</p>
+            <address>
+                101 2nd Street<br>
+                San Francisco, CA 94105<br>
+                États-Unis
+            </address>
+            <p>
+                Adresse indiquée dans les
+                <a href="https://www.netlify.com/legal/terms-of-use/">conditions d’utilisation de Netlify</a>.
+            </p>
         </section>
 
         <section class="mentions__section">
             <h2>Données personnelles</h2>
 
             <p>
-                Les données du formulaire de contact servent uniquement à répondre à votre demande. Elles ne sont ni cédées ni conservées au-delà d’un an. Vous pouvez demander leur suppression à
-                <a href="mailto:adoption@refuge-lesgrandspres.fr"><img class="mentions__icone icone" src="medias/icons/telephone.svg" alt="">
+                Le formulaire de contact est une démonstration : aucun service de réception des demandes ni aucun traitement applicatif n’est configuré dans le projet. Sa soumission envoie toutefois les champs par une requête POST à la page actuelle; aucun message n’est transmis à l’association. Le traitement éventuel par l’hébergeur n’est pas documenté ici. Ne saisissez pas de données personnelles réelles dans ce formulaire.
+            </p>
+            <p>
+                Le contenu pédagogique prévoit que, pour un formulaire opérationnel, les données servent uniquement à répondre à la demande, ne soient pas cédées et ne soient pas conservées au-delà d’un an. Une demande de suppression pourrait être adressée à
+                <a href="mailto:adoption@refuge-lesgrandspres.fr">
                     adoption@refuge-lesgrandspres.fr
                 </a>.
+                Ces modalités ne décrivent pas un traitement actuellement configuré.
             </p>
         </section>
 
@@ -76,7 +90,7 @@
             <h2>Crédits</h2>
 
             <p>
-                Site réalisé par Mahey RALAMBO, étudiant en BUT MMI, dans le cadre d’une SAÉ — client fictif.
+                Site réalisé par Mahey RALAMBO, étudiant en première année de BUT MMI, groupe A2, dans le cadre de la SAÉ105. Client : Les Grands Prés. Kit 9, charte graphique Artisanal chaleureux.
             </p>
 
             <h3>Photographies</h3>
@@ -166,9 +180,14 @@
             </ul>
 
             <h3>Vidéo</h3>
-            <p>Crédit de la vidéo Pexels à compléter.</p>
+            <p>
+                Fichier utilisé : <code>medias/refuge.mp4</code>. <code>CONTENU.md</code> indique Pexels comme source prévue, mais l’auteur, la page Pexels d’origine et la licence exacte ne sont pas documentés dans le projet et restent à confirmer.
+            </p>
 
             <h3>Polices de caractères</h3>
+            <p>
+                Les fichiers TTF variables sont fournis localement dans <code>medias/polices/</code>. Aucun fichier de licence séparé n’y est présent; les sources et licences SIL Open Font License 1.1 sont vérifiées et référencées ci-dessous.
+            </p>
             <ul class="mentions__credits">
                 <li>
                     Bricolage Grotesque — conçue par Mathieu Triay, © 2022 The Bricolage Grotesque Project Authors.
@@ -185,7 +204,25 @@
 
             <h3>Icônes</h3>
             <p>
+                Pictogrammes issus du kit Figma de la SAÉ105 (kit 9), basés sur
                 <a href="https://lucide.dev/">Lucide</a> — licence ISC.
+            </p>
+
+            <h3>Logos des partenaires</h3>
+            <p>Créations personnelles réalisées pour la SAÉ105 :</p>
+            <ul class="mentions__credits">
+                <li><code>medias/logo-tilleuls.svg</code> — Clinique vétérinaire des Tilleuls</li>
+                <li><code>medias/logo-croquettes.svg</code> — Croquettes &amp; Cie</li>
+                <li><code>medias/logo-pharmacie.svg</code> — Pharmacie du Pont</li>
+                <li><code>medias/logo-college.svg</code> — Collège des Lumières</li>
+            </ul>
+
+            <h3>Plan d’accès</h3>
+            <p>
+                Le fichier <code>medias/plan-acces.png</code> est utilisé comme plan indicatif du refuge fictif. Son auteur et sa provenance ne sont pas documentés dans le projet et restent à confirmer.
+            </p>
+            <p>
+                Aucun fichier WebVTT (<code>.vtt</code>) n’est présent dans le projet. La présence éventuelle de sous-titres incrustés dans <code>medias/refuge.mp4</code> et leur provenance restent à confirmer.
             </p>
         </section>
 
