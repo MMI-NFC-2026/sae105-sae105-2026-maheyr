@@ -10,12 +10,7 @@
 </head>
 <body>
 
-    <!-- Code généré avec Copilot SDK dans VS Code.
-         Modèle : identifiant exact non communiqué dans cette session.
-         Prompt : « Intégrer uniquement les icônes pertinentes de medias/icons dans les huit pages HTML selon les contraintes fournies. »
-         Prompt complémentaire : « Ajouter les classes BEM manquantes aux en-têtes, pieds de page, icônes et cartes animales à partir des styles existants, sans modifier le CSS ni le JavaScript. »
-         Prompt complémentaire : « Vérifier exhaustivement les sélecteurs CSS et ajouter les seules classes HTML nécessaires, sans modifier les autres contenus, CSS ou JavaScript. » -->
-   
+  
 
     <header class="header">
         <a class="header__logo" href="index.html">
@@ -53,21 +48,21 @@
         </p>
 
         <!-- Formulaire de contact -->
-        <form class="formulaire" method="post">
+        <form class="formulaire" action="404.html" method="get">
 
             <p>Tous les champs sont obligatoires, sauf le téléphone.</p>
 
             <div class="formulaire__champ">
                 <label class="champ__label" for="nom">Nom</label>
 
-                <input class="champ" type="text" id="nom" name="nom"
+                <input class="champ" type="text" id="nom"
                        autocomplete="name" required>
             </div>
 
             <div class="formulaire__champ">
                 <label class="champ__label" for="courriel">Courriel</label>
 
-                <input class="champ" type="email" id="courriel" name="courriel"
+                <input class="champ" type="email" id="courriel"
                        autocomplete="email"
                        aria-describedby="aide-courriel" required>
 
@@ -79,14 +74,14 @@
             <div class="formulaire__champ">
                 <label class="champ__label" for="telephone">Téléphone (facultatif)</label>
 
-                <input class="champ" type="tel" id="telephone" name="telephone"
+                <input class="champ" type="tel" id="telephone"
                        autocomplete="tel">
             </div>
 
             <div class="formulaire__champ">
                 <label class="champ__label" for="objet">Objet</label>
 
-                <select class="champ" id="objet" name="objet" required>
+                <select class="champ" id="objet" required>
                     <option value="">Choisir un objet</option>
                     <option value="adoption">Adoption</option>
                     <option value="famille-accueil">Famille d’accueil</option>
@@ -99,13 +94,13 @@
             <div class="formulaire__champ">
                 <label class="champ__label" for="message">Message</label>
 
-                <textarea class="champ champ--message" id="message" name="message"
+                <textarea class="champ champ--message" id="message"
                           rows="6" required></textarea>
             </div>
 
             <div class="formulaire__consentement">
                 <input class="case-a-cocher" type="checkbox" id="consentement"
-                       name="consentement" required>
+                       required>
 
                 <label class="consentement__label" for="consentement">
                     J’accepte que mes données servent uniquement à traiter ma demande.
