@@ -1,5 +1,6 @@
-# Crédits photographiques — Les Grands Prés
+# Crédits des ressources — Les Grands Prés
 
+## Photographies
 Toutes les photos viennent d'[Unsplash](https://unsplash.com/?utm_source=sae105_kit&utm_medium=referral) et sont publiées sous la [licence Unsplash](https://unsplash.com/license) : utilisation gratuite, y compris commerciale, sans autorisation à demander. L'attribution n'est pas obligatoire, mais elle est d'usage — et dans ce projet, elle est **attendue** dans la page Mentions légales.
 
 Fournies en JPEG, 1920 px au plus sur le plus grand côté. À toi de les exporter dans la bonne taille et le bon format.
@@ -17,3 +18,8 @@ Fournies en JPEG, 1920 px au plus sur le plus grand côté. À toi de les expor
 | `fiche-1-galerie-2.webp` | Fiche 1 · galerie | Photo de [Marco Grosso](https://unsplash.com/@marcozzolo90?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/a-sad-puppy-looks-out-from-a-doghouse-HpzfzpZ4HS0?utm_source=sae105_kit&utm_medium=referral) |
 | `fiche-2-galerie-1.webp` | Fiche 2 · galerie | Photo de [Brett Beutell](https://unsplash.com/@bootstakesphotos?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/a-small-white-dog-laying-on-top-of-a-blanket-ZPjXEdhQPq8?utm_source=sae105_kit&utm_medium=referral) |
 | `fiche-2-galerie-2.webp` | Fiche 2 · galerie | Photo de [Anatoly Maltsev](https://unsplash.com/@maltsev_?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/pit-bull-sadly-looks-through-the-fence-IqwG6qPfc48?utm_source=sae105_kit&utm_medium=referral) |
+
+## Polices de caractères
+
+- **Bricolage Grotesque** — conçue par Mathieu Triay, © 2022 The Bricolage Grotesque Project Authors. Police variable TTF (`wght` 200–800, `wdth` 75–100, `opsz` 12–96). [Source officielle](https://github.com/ateliertriay/bricolage) · Licence [SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/bricolagegrotesque/OFL.txt).
+- **Atkinson Hyperlegible Next** — The Atkinson Hyperlegible Next Project Authors (Braille Institute, Applied Design Works, Elliott Scott, Megan Eiswerth, Letters From Sweden), © 2020–2024. Police variable TTF (`wght` 200–800). [Source officielle](https://github.com/googlefonts/atkinson-hyperlegible-next) · Licence [SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/atkinsonhyperlegiblenext/OFL.txt).

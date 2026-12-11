@@ -1,3 +1,20 @@
+@font-face {
+    font-family: "Bricolage Grotesque";
+    src: url("../../medias/polices/BricolageGrotesque-VariableFont_opsz,wdth,wght.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 200 800;
+    font-stretch: 75% 100%;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Atkinson Hyperlegible Next";
+    src: url("../../medias/polices/AtkinsonHyperlegibleNext-VariableFont_wght.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 200 800;
+    font-display: swap;
+}
+
 :root {
     --surface-principale: #F4EEE3;
     --surface-secondaire: #E8DFCE;
@@ -32,8 +49,8 @@
     --taille-32: 2rem;
     --taille-40: 2.5rem;
 
-    --police-titre: "Bricolage Grotesque", sans-serif;
-    --police-texte: "Atkinson Hyperlegible Next", sans-serif;
+    --police-titre: "Bricolage Grotesque", Arial, sans-serif;
+    --police-texte: "Atkinson Hyperlegible Next", Arial, sans-serif;
 }
 
 
