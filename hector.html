@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/src/css/style.css">
+    <script src="/src/js/menu.js" defer></script>
     <title>Hector - Les Grands Prés</title>
 </head>
 <body>
@@ -17,16 +18,20 @@
          Prompt complémentaire : « Vérifier exhaustivement les sélecteurs CSS et ajouter les seules classes HTML nécessaires, sans modifier les autres contenus, CSS ou JavaScript. » -->
 
     <header class="header">
-        <a class="header__logo" href="index.html">Les Grands Prés</a>
+        <a class="header__logo" href="index.html">
+            <img class="header__pictogramme" src="/medias/icons/logo-hexagone.svg" alt="">
+            Les Grands Prés
+        </a>
 
         <button class="header__bouton" type="button"
-                aria-expanded="true" aria-controls="menu" hidden>
-            Menu
+                aria-label="Ouvrir le menu" aria-expanded="true" aria-controls="menu" hidden>
+            <img class="icone" src="/medias/icons/fermer.svg" alt="">
         </button>
 
         <nav class="header__menu" id="menu" aria-label="Navigation principale">
             <ul class="header__liens">
-                <li><a class="header__lien" href="animaux.html">Les animaux</a></li>
+                <li><a class="header__lien" href="index.html">Accueil</a></li>
+                <li><a class="header__lien" href="animaux.html" aria-current="page">Les animaux</a></li>
                 <li><a class="header__lien" href="le-refuge.html">Le refuge</a></li>
                 <li><a class="header__lien" href="contact.html">Contact</a></li>
                 <li><a class="header__lien" href="mentions-legales.html">Mentions légales</a></li>
