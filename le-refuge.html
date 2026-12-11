@@ -14,7 +14,8 @@
          Modèle : identifiant exact non communiqué dans cette session.
          Prompt : « Intégrer uniquement les icônes pertinentes de medias/icons dans les huit pages HTML selon les contraintes fournies. »
          Prompt complémentaire : « Ajouter les classes BEM manquantes aux en-têtes, pieds de page, icônes et cartes animales à partir des styles existants, sans modifier le CSS ni le JavaScript. »
-         Prompt complémentaire : « Vérifier exhaustivement les sélecteurs CSS et ajouter les seules classes HTML nécessaires, sans modifier les autres contenus, CSS ou JavaScript. » -->
+         Prompt complémentaire : « Vérifier exhaustivement les sélecteurs CSS et ajouter les seules classes HTML nécessaires, sans modifier les autres contenus, CSS ou JavaScript. »
+         Prompt complémentaire : « Remplacer le contenu provisoire de la vidéo du refuge par le lecteur HTML natif à partir du fichier refuge.mp4, en vérifiant les styles existants et la présence éventuelle des sous-titres WebVTT. » -->
 
     <header class="header">
         <a class="header__logo" href="index.html">
@@ -52,9 +53,10 @@
         </p>
 
         <figure class="video">
-            <div class="video__lecteur">
-                <p>Vidéo à venir</p>
-            </div>
+            <video class="video__lecteur" controls preload="metadata" playsinline>
+                <source src="medias/refuge.mp4" type="video/mp4">
+                Votre navigateur ne prend pas en charge la lecture des vidéos.
+            </video>
 
             <figcaption class="video__legende">
                 Une journée au refuge — 1 min 45, sous-titrée
