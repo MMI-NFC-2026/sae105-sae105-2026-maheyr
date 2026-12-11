@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/src/css/style.css">
     <script src="/src/js/menu.js" defer></script>
+    <script src="/src/js/lightbox.js" defer></script>
     <title>Gaïa - Les Grands Prés</title>
 </head>
 <body>
@@ -15,7 +16,9 @@
          Prompt : « Intégrer uniquement les icônes pertinentes de medias/icons dans les huit pages HTML selon les contraintes fournies. »
          Prompt complémentaire : « Ajouter les classes BEM manquantes aux en-têtes, pieds de page, icônes et cartes animales à partir des styles existants, sans modifier le CSS ni le JavaScript. »
          Prompt complémentaire : « Ajouter infos__terme et infos__valeur aux cinq termes/valeurs, et fiche__legende à la légende de la photo principale, uniquement dans gaia.html et hector.html. »
-         Prompt complémentaire : « Vérifier exhaustivement les sélecteurs CSS et ajouter les seules classes HTML nécessaires, sans modifier les autres contenus, CSS ou JavaScript. » -->
+         Prompt complémentaire : « Vérifier exhaustivement les sélecteurs CSS et ajouter les seules classes HTML nécessaires, sans modifier les autres contenus, CSS ou JavaScript. »
+         Prompt complémentaire : « Préparer une visionneuse accessible avec dialog natif pour la photo principale et la galerie de Gaïa et Hector, sans inclure les cartes compagnon. »
+         Pages où la visionneuse est visible : /gaia.html et /hector.html (URL publiques à compléter avant le rendu). -->
 
 
     <header class="header">
@@ -58,8 +61,12 @@
 
         <figure class="fiche__figure">
             <div class="photo">
-                <img class="photo__image" src="medias/item-1-gaia.webp"
-                     alt="Une chienne croisée berger au regard doux">
+                <a class="lightbox__declencheur" href="medias/item-1-gaia.webp"
+                   aria-label="Agrandir la photo : Une chienne croisée berger au regard doux"
+                   aria-haspopup="dialog" aria-controls="lightbox-gaia">
+                    <img class="photo__image" src="medias/item-1-gaia.webp"
+                         alt="Une chienne croisée berger au regard doux">
+                </a>
             </div>
 
             <figcaption class="fiche__legende">
@@ -116,18 +123,41 @@
 
             <div class="galerie__liste">
                 <div class="photo galerie__photo">
-                    <img class="photo__image galerie__image" src="medias/fiche-1-galerie-1.webp"
-                         alt="Un chien qui court dans un pré"
-                         loading="lazy">
+                    <a class="lightbox__declencheur" href="medias/fiche-1-galerie-1.webp"
+                       aria-label="Agrandir la photo : Un chien qui court dans un pré"
+                       aria-haspopup="dialog" aria-controls="lightbox-gaia">
+                        <img class="photo__image galerie__image" src="medias/fiche-1-galerie-1.webp"
+                             alt="Un chien qui court dans un pré"
+                             loading="lazy">
+                    </a>
                 </div>
 
                 <div class="photo galerie__photo">
-                    <img class="photo__image galerie__image" src="medias/fiche-1-galerie-2.webp"
-                         alt="Une bénévole qui caresse un chien"
-                         loading="lazy">
+                    <a class="lightbox__declencheur" href="medias/fiche-1-galerie-2.webp"
+                       aria-label="Agrandir la photo : Une bénévole qui caresse un chien"
+                       aria-haspopup="dialog" aria-controls="lightbox-gaia">
+                        <img class="photo__image galerie__image" src="medias/fiche-1-galerie-2.webp"
+                             alt="Une bénévole qui caresse un chien"
+                             loading="lazy">
+                    </a>
                 </div>
             </div>
         </section>
+
+        <dialog class="lightbox" id="lightbox-gaia" aria-label="Visionneuse de photos de Gaïa">
+            <div class="lightbox__commandes">
+                <button class="lightbox__bouton lightbox__bouton--precedent" type="button"
+                        aria-label="Photo précédente">‹</button>
+                <button class="lightbox__bouton lightbox__bouton--fermer" type="button"
+                        aria-label="Fermer la visionneuse">×</button>
+                <button class="lightbox__bouton lightbox__bouton--suivant" type="button"
+                        aria-label="Photo suivante">›</button>
+            </div>
+            <figure class="lightbox__figure">
+                <img class="lightbox__image" alt="">
+                <figcaption class="lightbox__legende" hidden></figcaption>
+            </figure>
+        </dialog>
 
         <section class="compagnon">
             <h2>Un autre compagnon ?</h2>
