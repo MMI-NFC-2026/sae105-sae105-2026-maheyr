@@ -11,7 +11,7 @@
 | AC14.01 — Exploiter de manière autonome un environnement de développement efficace et productif | Fait avec aide | Historique Git : préciser un commit significatif. |
 | AC14.02 — Produire des pages Web statiques et fluides utilisant un balisage sémantique efficace | Fait avec aide | index.html et style.css : préciser les lignes concernées. |
 | AC14.03 — Générer des pages Web ou vues à partir de données structurées incluant des interactions simples | Fait avec aide | menu.js ou lightbox.js : préciser les lignes de l'interaction réalisée. |
-| AC14.04 — Mettre en ligne une application Web en utilisant une solution d'hébergement standard | Fait avec aide | Site publié sur Netlify : https://extraordinary-madeleine-cdf24d.netlify.app/ — ajouter une capture du déploiement. |
+| AC14.04 — Mettre en ligne une application Web en utilisant une solution d'hébergement standard | Fait avec aide | Site publié sur Netlify : https://exquisite-biscuit-d180db.netlify.app/ — ajouter une capture du déploiement. |
 
 ## 2. Développement d'une trace
 
